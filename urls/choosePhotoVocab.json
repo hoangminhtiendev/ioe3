@@ -1,0 +1,2356 @@
+[
+  {
+    "id": 1,
+    "text": "Greetings and friends",
+    "imageUrl": "https://hoangminhtiendev.github.io/ioe3/photos/topic1.png",
+    "scenes": []
+  },
+  {
+    "id": 2,
+    "text": "Body and appearance",
+    "imageUrl": "https://hoangminhtiendev.github.io/ioe3/photos/topic2.png",
+    "scenes": []
+  },
+  {
+    "id": 3,
+    "text": "Family",
+    "imageUrl": "https://hoangminhtiendev.github.io/ioe3/photos/topic3.png",
+    "scenes": []
+  },
+  {
+    "id": 4,
+    "text": "Jobs",
+    "imageUrl": "https://hoangminhtiendev.github.io/ioe3/photos/topic4.png",
+    "scenes": []
+  },
+  {
+    "id": 5,
+    "text": "School places",
+    "imageUrl": "https://hoangminhtiendev.github.io/ioe3/photos/topic5.png",
+    "scenes": []
+  },
+  {
+    "id": 6,
+    "text": "Classroom language",
+    "imageUrl": "https://hoangminhtiendev.github.io/ioe3/photos/topic6.png",
+    "scenes": []
+  },
+  {
+    "id": 7,
+    "text": "School things",
+    "imageUrl": "https://hoangminhtiendev.github.io/ioe3/photos/topic7.png",
+    "scenes": [
+      {
+        "id": 1,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/calculator.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/pencilcase.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/calculator.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/sticker.png"
+        ],
+        "imageNames": [
+          "pencil case",
+          "calculator",
+          "sticker"
+        ],
+        "correctIndex": 1,
+        "hint": "calculator: máy tính cầm tay"
+      },
+      {
+        "id": 2,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/thisismyschoolbag.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/thisismyschoolbag.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/thisismypencilcase.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/thisismywaterbottle.png"
+        ],
+        "imageNames": [
+          "This is my school bag.",
+          "This is my pencil case.",
+          "This is my water bottle."
+        ],
+        "correctIndex": 0,
+        "hint": "This is my school bag: Đây là cặp sách của mình."
+      },
+      {
+        "id": 3,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/therearetwobooksonthedesk.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/thereisonebookonthedesk.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/therearetwobooksonthedesk.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/therearefivebooksonthedesk.png"
+        ],
+        "imageNames": [
+          "There is one book on the desk.",
+          "There are two books on the desk.",
+          "There are five books on the desk."
+        ],
+        "correctIndex": 1,
+        "hint": "There are two books on the desk: Có hai quyển sách trên bàn."
+      },
+      {
+        "id": 4,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/pencil.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/pencil.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/chair.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/eraser.png"
+        ],
+        "imageNames": [
+          "pencil",
+          "chair",
+          "eraser"
+        ],
+        "correctIndex": 0,
+        "hint": "pencil: bút chì"
+      },
+      {
+        "id": 5,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/pen.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/pen.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/book.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/ruler.png"
+        ],
+        "imageNames": [
+          "pen",
+          "book",
+          "ruler"
+        ],
+        "correctIndex": 0,
+        "hint": "pen: cái bút mực"
+      },
+      {
+        "id": 6,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/bookshelf.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/board.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/lunchbox.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/bookshelf.png"
+        ],
+        "imageNames": [
+          "board",
+          "lunch box",
+          "bookshelf"
+        ],
+        "correctIndex": 2,
+        "hint": "bookshelf: giá sách"
+      },
+      {
+        "id": 7,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/pencilsharpener.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/pencilsharpener.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/pen.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/schoolbag.png"
+        ],
+        "imageNames": [
+          "pencil sharpener",
+          "pen",
+          "school bag"
+        ],
+        "correctIndex": 0,
+        "hint": "pencil sharpener: gọt bút chì"
+      },
+      {
+        "id": 8,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/ayellowpencilcase.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/ayellowpencilcase.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/apinkpencilcase.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/agreenschoolbag.png"
+        ],
+        "imageNames": [
+          "a yellow pencil case",
+          "a pink pencil case",
+          "a green school bag"
+        ],
+        "correctIndex": 0,
+        "hint": "a yellow pencil case: hộp bút màu vàng"
+      },
+      {
+        "id": 9,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/twoerasers.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/fourerasers.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/twoerasers.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/oneeraser.png"
+        ],
+        "imageNames": [
+          "four erasers",
+          "two erasers",
+          "one eraser"
+        ],
+        "correctIndex": 1,
+        "hint": "two erasers: hai cục tẩy"
+      },
+      {
+        "id": 10,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/agirlisreadingabook.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/agirlisdrawingapicture.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/agirlisreadingabook.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/agirliscuttingpaper.png"
+        ],
+        "imageNames": [
+          "A girl is drawing a picture.",
+          "A girl is reading a book.",
+          "A girl is cutting paper."
+        ],
+        "correctIndex": 1,
+        "hint": "A girl is reading a book: Một bạn gái đang đọc sách."
+      },
+      {
+        "id": 11,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/theschoolbagisonthechair.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/theschoolbagisonthechair.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/theschoolbagisbehindthedoor.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/theschoolbagisunderthedesk.png"
+        ],
+        "imageNames": [
+          "The school bag is on the chair.",
+          "The school bag is behind the door.",
+          "The school bag is under the desk."
+        ],
+        "correctIndex": 0,
+        "hint": "The school bag is on the chair: Cặp sách ở trên ghế."
+      },
+      {
+        "id": 12,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/stapler.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/stapler.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/gluestick.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/dictionary.png"
+        ],
+        "imageNames": [
+          "stapler",
+          "glue stick",
+          "dictionary"
+        ],
+        "correctIndex": 0,
+        "hint": "stapler: cái dập ghim"
+      },
+      {
+        "id": 13,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/aboyiswritinginhisnotebook.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/aboyiscleaningtheboard.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/aboyisopeninghisschoolbag.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/aboyiswritinginhisnotebook.png"
+        ],
+        "imageNames": [
+          "A boy is cleaning the board.",
+          "A boy is opening his school bag.",
+          "A boy is writing in his notebook."
+        ],
+        "correctIndex": 2,
+        "hint": "A boy is writing in his notebook: Một bạn trai đang viết vào vở."
+      },
+      {
+        "id": 14,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/board.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/globe.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/chair.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/board.png"
+        ],
+        "imageNames": [
+          "globe",
+          "chair",
+          "board"
+        ],
+        "correctIndex": 2,
+        "hint": "board: cái bảng"
+      },
+      {
+        "id": 15,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/crayon.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/stapler.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/crayon.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/paper.png"
+        ],
+        "imageNames": [
+          "stapler",
+          "crayon",
+          "paper"
+        ],
+        "correctIndex": 1,
+        "hint": "crayon: bút sáp màu"
+      },
+      {
+        "id": 16,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/therulerisinthepencilcase.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/therulerisonthechair.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/therulerisinthepencilcase.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/therulerisunderthebook.png"
+        ],
+        "imageNames": [
+          "The ruler is on the chair.",
+          "The ruler is in the pencil case.",
+          "The ruler is under the book."
+        ],
+        "correctIndex": 1,
+        "hint": "The ruler is in the pencil case: Cái thước ở trong hộp bút."
+      },
+      {
+        "id": 17,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/theclockisabovetheboard.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/theposterisbehindthedesk.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/theclockisabovetheboard.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/themapisnexttotheboard.png"
+        ],
+        "imageNames": [
+          "The poster is behind the desk.",
+          "The clock is above the board.",
+          "The map is next to the board."
+        ],
+        "correctIndex": 1,
+        "hint": "The clock is above the board: Đồng hồ ở phía trên bảng."
+      },
+      {
+        "id": 18,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/poster.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/poster.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/stapler.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/chair.png"
+        ],
+        "imageNames": [
+          "poster",
+          "stapler",
+          "chair"
+        ],
+        "correctIndex": 0,
+        "hint": "poster: tấm áp phích"
+      },
+      {
+        "id": 19,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/paintbrush.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/paintbrush.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/book.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/pencilsharpener.png"
+        ],
+        "imageNames": [
+          "paintbrush",
+          "book",
+          "pencil sharpener"
+        ],
+        "correctIndex": 0,
+        "hint": "paintbrush: cọ vẽ"
+      },
+      {
+        "id": 20,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/idrawwithapencil.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/iwritewithchalk.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/ipaintwithapaintbrush.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/idrawwithapencil.png"
+        ],
+        "imageNames": [
+          "I write with chalk.",
+          "I paint with a paintbrush.",
+          "I draw with a pencil."
+        ],
+        "correctIndex": 2,
+        "hint": "I draw with a pencil: Mình vẽ bằng bút chì."
+      },
+      {
+        "id": 21,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/ruler.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/scissors.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/globe.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/ruler.png"
+        ],
+        "imageNames": [
+          "scissors",
+          "globe",
+          "ruler"
+        ],
+        "correctIndex": 2,
+        "hint": "ruler: thước kẻ"
+      },
+      {
+        "id": 22,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/theboyisusingacomputer.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/theboyissharpeningapencil.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/theboyispaintingapicture.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/theboyisusingacomputer.png"
+        ],
+        "imageNames": [
+          "The boy is sharpening a pencil.",
+          "The boy is painting a picture.",
+          "The boy is using a computer."
+        ],
+        "correctIndex": 2,
+        "hint": "The boy is using a computer: Bạn trai đang dùng máy tính."
+      },
+      {
+        "id": 23,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/chalk.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/sticker.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/chalk.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/calculator.png"
+        ],
+        "imageNames": [
+          "sticker",
+          "chalk",
+          "calculator"
+        ],
+        "correctIndex": 1,
+        "hint": "chalk: viên phấn"
+      },
+      {
+        "id": 24,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/aboxofcrayons.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/aboxofchalk.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/apileofbooks.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/aboxofcrayons.png"
+        ],
+        "imageNames": [
+          "a box of chalk",
+          "a pile of books",
+          "a box of crayons"
+        ],
+        "correctIndex": 2,
+        "hint": "a box of crayons: hộp bút sáp màu"
+      },
+      {
+        "id": 25,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/chair.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/bookshelf.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/desk.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/chair.png"
+        ],
+        "imageNames": [
+          "bookshelf",
+          "desk",
+          "chair"
+        ],
+        "correctIndex": 2,
+        "hint": "chair: cái ghế"
+      },
+      {
+        "id": 26,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/myeraserisonthenotebook.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/myeraserisnexttotheruler.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/myeraserisonthenotebook.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/myeraserisunderthechair.png"
+        ],
+        "imageNames": [
+          "My eraser is next to the ruler.",
+          "My eraser is on the notebook.",
+          "My eraser is under the chair."
+        ],
+        "correctIndex": 1,
+        "hint": "My eraser is on the notebook: Tẩy của mình ở trên vở."
+      },
+      {
+        "id": 27,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/shehasayellowcrayon.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/shehasagreencrayon.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/shehasayellowcrayon.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/shehasapurplecrayon.png"
+        ],
+        "imageNames": [
+          "She has a green crayon.",
+          "She has a yellow crayon.",
+          "She has a purple crayon."
+        ],
+        "correctIndex": 1,
+        "hint": "She has a yellow crayon: Bạn ấy có bút sáp màu vàng."
+      },
+      {
+        "id": 28,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/pencilcase.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/waterbottle.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/pencilcase.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/map.png"
+        ],
+        "imageNames": [
+          "water bottle",
+          "pencil case",
+          "map"
+        ],
+        "correctIndex": 1,
+        "hint": "pencil case: hộp bút"
+      },
+      {
+        "id": 29,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/schoolbag.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/schoolbag.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/chair.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/ruler.png"
+        ],
+        "imageNames": [
+          "school bag",
+          "chair",
+          "ruler"
+        ],
+        "correctIndex": 0,
+        "hint": "school bag: cặp sách"
+      },
+      {
+        "id": 30,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/waterbottle.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/folder.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/waterbottle.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/lunchbox.png"
+        ],
+        "imageNames": [
+          "folder",
+          "water bottle",
+          "lunch box"
+        ],
+        "correctIndex": 1,
+        "hint": "water bottle: bình nước"
+      },
+      {
+        "id": 31,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/map.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/map.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/clock.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/chair.png"
+        ],
+        "imageNames": [
+          "map",
+          "clock",
+          "chair"
+        ],
+        "correctIndex": 0,
+        "hint": "map: bản đồ"
+      },
+      {
+        "id": 32,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/thisnotebookisbig.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/thisnotebookissmall.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/thisnotebookisbig.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/thisnotebookistorn.png"
+        ],
+        "imageNames": [
+          "This notebook is small.",
+          "This notebook is big.",
+          "This notebook is torn."
+        ],
+        "correctIndex": 1,
+        "hint": "This notebook is big: Quyển vở này to."
+      },
+      {
+        "id": 33,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/thebookisonthedesk.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/thebookisintheschoolbag.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/thebookisunderthedesk.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/thebookisonthedesk.png"
+        ],
+        "imageNames": [
+          "The book is in the school bag.",
+          "The book is under the desk.",
+          "The book is on the desk."
+        ],
+        "correctIndex": 2,
+        "hint": "The book is on the desk: Quyển sách ở trên bàn."
+      },
+      {
+        "id": 34,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/thepencilsareinthebox.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/thepencilsareonthefloor.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/thepencilsarenexttothebox.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/thepencilsareinthebox.png"
+        ],
+        "imageNames": [
+          "The pencils are on the floor.",
+          "The pencils are next to the box.",
+          "The pencils are in the box."
+        ],
+        "correctIndex": 2,
+        "hint": "The pencils are in the box: Những cái bút chì ở trong hộp."
+      },
+      {
+        "id": 35,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/agreenschoolbag.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/agreenschoolbag.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/apinkpencilcase.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/abrownschoolbag.png"
+        ],
+        "imageNames": [
+          "a green school bag",
+          "a pink pencil case",
+          "a brown school bag"
+        ],
+        "correctIndex": 0,
+        "hint": "a green school bag: cặp sách màu xanh lá"
+      },
+      {
+        "id": 36,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/ablueruler.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/ablueruler.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/ayellowruler.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/agreenruler.png"
+        ],
+        "imageNames": [
+          "a blue ruler",
+          "a yellow ruler",
+          "a green ruler"
+        ],
+        "correctIndex": 0,
+        "hint": "a blue ruler: cái thước màu xanh dương"
+      },
+      {
+        "id": 37,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/book.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/desk.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/book.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/gluestick.png"
+        ],
+        "imageNames": [
+          "desk",
+          "book",
+          "glue stick"
+        ],
+        "correctIndex": 1,
+        "hint": "book: quyển sách"
+      },
+      {
+        "id": 38,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/gluestick.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/crayon.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/gluestick.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/ruler.png"
+        ],
+        "imageNames": [
+          "crayon",
+          "glue stick",
+          "ruler"
+        ],
+        "correctIndex": 1,
+        "hint": "glue stick: thỏi keo dán"
+      },
+      {
+        "id": 39,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/globe.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/globe.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/lunchbox.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/poster.png"
+        ],
+        "imageNames": [
+          "globe",
+          "lunch box",
+          "poster"
+        ],
+        "correctIndex": 0,
+        "hint": "globe: quả địa cầu"
+      },
+      {
+        "id": 40,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/folder.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/globe.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/folder.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/crayon.png"
+        ],
+        "imageNames": [
+          "globe",
+          "folder",
+          "crayon"
+        ],
+        "correctIndex": 1,
+        "hint": "folder: bìa đựng tài liệu"
+      },
+      {
+        "id": 41,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/hehasarulerandapen.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/hehasabookandaneraser.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/hehasabagandawaterbottle.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/hehasarulerandapen.png"
+        ],
+        "imageNames": [
+          "He has a book and an eraser.",
+          "He has a bag and a water bottle.",
+          "He has a ruler and a pen."
+        ],
+        "correctIndex": 2,
+        "hint": "He has a ruler and a pen: Bạn ấy có thước và bút mực."
+      },
+      {
+        "id": 42,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/abrokenpencil.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/asharppencil.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/abrokenpencil.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/alongruler.png"
+        ],
+        "imageNames": [
+          "a sharp pencil",
+          "a broken pencil",
+          "a long ruler"
+        ],
+        "correctIndex": 1,
+        "hint": "a broken pencil: cái bút chì bị gãy"
+      },
+      {
+        "id": 43,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/notebook.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/notebook.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/paintbrush.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/chair.png"
+        ],
+        "imageNames": [
+          "notebook",
+          "paintbrush",
+          "chair"
+        ],
+        "correctIndex": 0,
+        "hint": "notebook: quyển vở"
+      },
+      {
+        "id": 44,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/dictionary.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/dictionary.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/scissors.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/desk.png"
+        ],
+        "imageNames": [
+          "dictionary",
+          "scissors",
+          "desk"
+        ],
+        "correctIndex": 0,
+        "hint": "dictionary: từ điển"
+      },
+      {
+        "id": 45,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/sticker.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/sticker.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/stapler.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/marker.png"
+        ],
+        "imageNames": [
+          "sticker",
+          "stapler",
+          "marker"
+        ],
+        "correctIndex": 0,
+        "hint": "sticker: hình dán"
+      },
+      {
+        "id": 46,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/scissors.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/paintbrush.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/calculator.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/scissors.png"
+        ],
+        "imageNames": [
+          "paintbrush",
+          "calculator",
+          "scissors"
+        ],
+        "correctIndex": 2,
+        "hint": "scissors: cái kéo"
+      },
+      {
+        "id": 47,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/marker.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/paintbox.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/eraser.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/marker.png"
+        ],
+        "imageNames": [
+          "paint box",
+          "eraser",
+          "marker"
+        ],
+        "correctIndex": 2,
+        "hint": "marker: bút dạ"
+      },
+      {
+        "id": 48,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/lunchbox.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/lunchbox.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/marker.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/computer.png"
+        ],
+        "imageNames": [
+          "lunch box",
+          "marker",
+          "computer"
+        ],
+        "correctIndex": 0,
+        "hint": "lunch box: hộp cơm trưa"
+      },
+      {
+        "id": 49,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/openyourbookplease.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/openyourbookplease.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/putyourbookinyourbagplease.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/closeyourbookplease.png"
+        ],
+        "imageNames": [
+          "Open your book, please.",
+          "Put your book in your bag, please.",
+          "Close your book, please."
+        ],
+        "correctIndex": 0,
+        "hint": "Open your book, please: Hãy mở sách ra."
+      },
+      {
+        "id": 50,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/thereisaglobeonthebookshelf.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/thereisaclockonthebookshelf.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/thereisalunchboxonthebookshelf.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/thereisaglobeonthebookshelf.png"
+        ],
+        "imageNames": [
+          "There is a clock on the bookshelf.",
+          "There is a lunch box on the bookshelf.",
+          "There is a globe on the bookshelf."
+        ],
+        "correctIndex": 2,
+        "hint": "There is a globe on the bookshelf: Có quả địa cầu trên giá sách."
+      },
+      {
+        "id": 51,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/paper.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/globe.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/paper.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/scissors.png"
+        ],
+        "imageNames": [
+          "globe",
+          "paper",
+          "scissors"
+        ],
+        "correctIndex": 1,
+        "hint": "paper: tờ giấy"
+      },
+      {
+        "id": 52,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/alongruler.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/abrokenpencil.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/ashortruler.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/alongruler.png"
+        ],
+        "imageNames": [
+          "a broken pencil",
+          "a short ruler",
+          "a long ruler"
+        ],
+        "correctIndex": 2,
+        "hint": "a long ruler: cái thước dài"
+      },
+      {
+        "id": 53,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/anopenbook.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/apileofbooks.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/aclosedbook.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/anopenbook.png"
+        ],
+        "imageNames": [
+          "a pile of books",
+          "a closed book",
+          "an open book"
+        ],
+        "correctIndex": 2,
+        "hint": "an open book: quyển sách đang mở"
+      },
+      {
+        "id": 54,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/aredpen.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/abluepen.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/ablackpen.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/aredpen.png"
+        ],
+        "imageNames": [
+          "a blue pen",
+          "a black pen",
+          "a red pen"
+        ],
+        "correctIndex": 2,
+        "hint": "a red pen: cái bút màu đỏ"
+      },
+      {
+        "id": 55,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/ihaveapen.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/ihaveapen.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/ihavearuler.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/ihaveabook.png"
+        ],
+        "imageNames": [
+          "I have a pen.",
+          "I have a ruler.",
+          "I have a book."
+        ],
+        "correctIndex": 0,
+        "hint": "I have a pen: Mình có một cái bút."
+      },
+      {
+        "id": 56,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/apileofbooks.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/onepencil.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/aboxofchalk.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/apileofbooks.png"
+        ],
+        "imageNames": [
+          "one pencil",
+          "a box of chalk",
+          "a pile of books"
+        ],
+        "correctIndex": 2,
+        "hint": "a pile of books: một chồng sách"
+      },
+      {
+        "id": 57,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/myschoolbagisred.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/myschoolbagisblack.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/myschoolbagisblue.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/myschoolbagisred.png"
+        ],
+        "imageNames": [
+          "My school bag is black.",
+          "My school bag is blue.",
+          "My school bag is red."
+        ],
+        "correctIndex": 2,
+        "hint": "My school bag is red: Cặp của mình màu đỏ."
+      },
+      {
+        "id": 58,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/clock.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/clock.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/board.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/globe.png"
+        ],
+        "imageNames": [
+          "clock",
+          "board",
+          "globe"
+        ],
+        "correctIndex": 0,
+        "hint": "clock: đồng hồ treo tường"
+      },
+      {
+        "id": 59,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/paintbox.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/waterbottle.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/paintbox.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/globe.png"
+        ],
+        "imageNames": [
+          "water bottle",
+          "paint box",
+          "globe"
+        ],
+        "correctIndex": 1,
+        "hint": "paint box: hộp màu vẽ"
+      },
+      {
+        "id": 60,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/aclosedbook.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/aclosedbook.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/aboxofcrayons.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/anopenbook.png"
+        ],
+        "imageNames": [
+          "a closed book",
+          "a box of crayons",
+          "an open book"
+        ],
+        "correctIndex": 0,
+        "hint": "a closed book: quyển sách đang đóng"
+      },
+      {
+        "id": 61,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/computer.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/map.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/bookshelf.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/computer.png"
+        ],
+        "imageNames": [
+          "map",
+          "bookshelf",
+          "computer"
+        ],
+        "correctIndex": 2,
+        "hint": "computer: máy vi tính"
+      },
+      {
+        "id": 62,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/threepencils.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/sixpencils.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/threepencils.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/onepencil.png"
+        ],
+        "imageNames": [
+          "six pencils",
+          "three pencils",
+          "one pencil"
+        ],
+        "correctIndex": 1,
+        "hint": "three pencils: ba cái bút chì"
+      },
+      {
+        "id": 63,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/eraser.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/clock.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/pencil.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/eraser.png"
+        ],
+        "imageNames": [
+          "clock",
+          "pencil",
+          "eraser"
+        ],
+        "correctIndex": 2,
+        "hint": "eraser: cục tẩy"
+      },
+      {
+        "id": 64,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/theyarestickingpictureswithglue.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/theyarecolouringpictureswithcrayons.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/theyarestickingpictureswithglue.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/theyarecuttingpictureswithscissors.png"
+        ],
+        "imageNames": [
+          "They are colouring pictures with crayons.",
+          "They are sticking pictures with glue.",
+          "They are cutting pictures with scissors."
+        ],
+        "correctIndex": 1,
+        "hint": "They are sticking pictures with glue: Các bạn đang dán tranh bằng keo."
+      },
+      {
+        "id": 65,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/desk.mp3",
+        "question": "",
+        "imageUrls": [
+          "https://hoangminhtiendev.github.io/ioe3/photos/clock.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/desk.png",
+          "https://hoangminhtiendev.github.io/ioe3/photos/schoolbag.png"
+        ],
+        "imageNames": [
+          "clock",
+          "desk",
+          "school bag"
+        ],
+        "correctIndex": 1,
+        "hint": "desk: bàn học"
+      },
+      {
+        "id": 66,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/thereisamatonthewall.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "There is a map on the wall.",
+          "There is a mask on the wall.",
+          "There is a mat on the wall."
+        ],
+        "correctIndex": 2,
+        "hint": "There is a mat on the wall.: Có một tấm thảm treo trên tường."
+      },
+      {
+        "id": 67,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/passmethescissorsplease.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "Pass me the sticker, please.",
+          "Pass me the stapler, please.",
+          "Pass me the scissors, please."
+        ],
+        "correctIndex": 2,
+        "hint": "Pass me the scissors, please.: Đưa giúp mình cái kéo."
+      },
+      {
+        "id": 68,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/caniuseyourmarker.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "Can I use your marker?",
+          "Can I use your mirror?",
+          "Can I use your mouse?"
+        ],
+        "correctIndex": 0,
+        "hint": "Can I use your marker?: Mình dùng bút dạ của bạn được không?"
+      },
+      {
+        "id": 69,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/lookattheboardplease.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "Look at the boy, please.",
+          "Look at the board, please.",
+          "Look at the bird, please."
+        ],
+        "correctIndex": 1,
+        "hint": "Look at the board, please.: Hãy nhìn lên bảng."
+      },
+      {
+        "id": 70,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/doyouhaveacrayon.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "Do you have a crab?",
+          "Do you have a crown?",
+          "Do you have a crayon?"
+        ],
+        "correctIndex": 2,
+        "hint": "Do you have a crayon?: Bạn có bút sáp màu không?"
+      },
+      {
+        "id": 71,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/thisismybook.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "This is my bag.",
+          "This is my book.",
+          "This is my box."
+        ],
+        "correctIndex": 1,
+        "hint": "This is my book.: Đây là quyển sách của mình."
+      },
+      {
+        "id": 72,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/whereismyglass.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "Where is my glue?",
+          "Where is my globe?",
+          "Where is my glass?"
+        ],
+        "correctIndex": 2,
+        "hint": "Where is my glass?: Cái cốc của mình đâu?"
+      },
+      {
+        "id": 73,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/mypensareinthebox.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "My pens are in the box.",
+          "My pencils are in the box.",
+          "My pictures are in the box."
+        ],
+        "correctIndex": 0,
+        "hint": "My pens are in the box.: Bút mực của mình ở trong hộp."
+      },
+      {
+        "id": 74,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/thisdiaryismine.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "This dictionary is mine.",
+          "This drawing is mine.",
+          "This diary is mine."
+        ],
+        "correctIndex": 2,
+        "hint": "This diary is mine.: Quyển nhật ký này là của mình."
+      },
+      {
+        "id": 75,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/putyourbooksinthebag.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "Put your book in the bag.",
+          "Put your boots in the bag.",
+          "Put your books in the bag."
+        ],
+        "correctIndex": 2,
+        "hint": "Put your books in the bag.: Hãy cho những quyển sách vào túi."
+      },
+      {
+        "id": 76,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/thepencilcaseisround.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "The pencil case is rectangular.",
+          "The pencil case is red.",
+          "The pencil case is round."
+        ],
+        "correctIndex": 2,
+        "hint": "The pencil case is round.: Hộp bút hình tròn."
+      },
+      {
+        "id": 77,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/myeraserisonthebox.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "My eraser is on the book.",
+          "My eraser is on the bed.",
+          "My eraser is on the box."
+        ],
+        "correctIndex": 2,
+        "hint": "My eraser is on the box.: Tẩy của mình ở trên cái hộp."
+      },
+      {
+        "id": 78,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/doyouhaveacrab.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "Do you have a crayon?",
+          "Do you have a crown?",
+          "Do you have a crab?"
+        ],
+        "correctIndex": 2,
+        "hint": "Do you have a crab?: Bạn có con cua không?"
+      },
+      {
+        "id": 79,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/ihaveanewpen.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "I have a new pencil case.",
+          "I have a new pencil.",
+          "I have a new pen."
+        ],
+        "correctIndex": 2,
+        "hint": "I have a new pen.: Mình có một cái bút mực mới."
+      },
+      {
+        "id": 80,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/therulerislittle.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "The ruler is light.",
+          "The ruler is little.",
+          "The ruler is long."
+        ],
+        "correctIndex": 1,
+        "hint": "The ruler is little.: Cái thước thì nhỏ."
+      },
+      {
+        "id": 81,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/mayibringaruler.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "May I bring a ruler?",
+          "May I buy a ruler?",
+          "May I borrow a ruler?"
+        ],
+        "correctIndex": 0,
+        "hint": "May I bring a ruler?: Mình mang theo một cái thước được không?"
+      },
+      {
+        "id": 82,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/therearebooksonthesofa.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "There are books on the shelf.",
+          "There are books on the seat.",
+          "There are books on the sofa."
+        ],
+        "correctIndex": 2,
+        "hint": "There are books on the sofa.: Có sách trên ghế sô pha."
+      },
+      {
+        "id": 83,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/ineedsomepaper.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "I need some pens.",
+          "I need some paper.",
+          "I need some paint."
+        ],
+        "correctIndex": 1,
+        "hint": "I need some paper.: Mình cần một ít giấy."
+      },
+      {
+        "id": 84,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/herschoolbagisgreen.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "Her school bag is great.",
+          "Her school bag is green.",
+          "Her school bag is grey."
+        ],
+        "correctIndex": 1,
+        "hint": "Her school bag is green.: Cặp của bạn ấy màu xanh lá."
+      },
+      {
+        "id": 85,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/myfriendhasafolderonhisdesk.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "My friend has a fan on his desk.",
+          "My friend has a flag on his desk.",
+          "My friend has a folder on his desk."
+        ],
+        "correctIndex": 2,
+        "hint": "My friend has a folder on his desk.: Bạn mình có một cái bìa hồ sơ trên bàn."
+      },
+      {
+        "id": 86,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/myfriendhasaflagonhisdesk.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "My friend has a folder on his desk.",
+          "My friend has a flag on his desk.",
+          "My friend has a fan on his desk."
+        ],
+        "correctIndex": 1,
+        "hint": "My friend has a flag on his desk.: Bạn mình có một lá cờ trên bàn."
+      },
+      {
+        "id": 87,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/theyhavesixbooks.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "They have seven books.",
+          "They have six books.",
+          "They have sixteen books."
+        ],
+        "correctIndex": 1,
+        "hint": "They have six books.: Họ có sáu quyển sách."
+      },
+      {
+        "id": 88,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/thechairisneartheboard.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "The chalk is near the board.",
+          "The chair is near the board.",
+          "The child is near the board."
+        ],
+        "correctIndex": 1,
+        "hint": "The chair is near the board.: Cái ghế ở gần bảng."
+      },
+      {
+        "id": 89,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/thisisashortruler.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "This is a soft ruler.",
+          "This is a short ruler.",
+          "This is a small ruler."
+        ],
+        "correctIndex": 1,
+        "hint": "This is a short ruler.: Đây là một cái thước ngắn."
+      },
+      {
+        "id": 90,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/shehasanicenotebook.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "She has a nice notebook.",
+          "She has a new notebook.",
+          "She has a neat notebook."
+        ],
+        "correctIndex": 0,
+        "hint": "She has a nice notebook.: Bạn ấy có một quyển vở đẹp."
+      },
+      {
+        "id": 91,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/thedishisunderthewindow.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "The dish is under the window.",
+          "The dog is under the window.",
+          "The desk is under the window."
+        ],
+        "correctIndex": 0,
+        "hint": "The dish is under the window.: Cái đĩa ở dưới cửa sổ."
+      },
+      {
+        "id": 92,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/theyhavesevenbooks.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "They have six books.",
+          "They have seven books.",
+          "They have sixteen books."
+        ],
+        "correctIndex": 1,
+        "hint": "They have seven books.: Họ có bảy quyển sách."
+      },
+      {
+        "id": 93,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/caniuseyourmirror.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "Can I use your marker?",
+          "Can I use your mirror?",
+          "Can I use your mouse?"
+        ],
+        "correctIndex": 1,
+        "hint": "Can I use your mirror?: Mình dùng cái gương của bạn được không?"
+      },
+      {
+        "id": 94,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/hehastencrayons.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "He has ten crayons.",
+          "He has two crayons.",
+          "He has twelve crayons."
+        ],
+        "correctIndex": 0,
+        "hint": "He has ten crayons.: Bạn ấy có mười bút sáp màu."
+      },
+      {
+        "id": 95,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/itsapaperbox.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "It's a paper box.",
+          "It's a paint box.",
+          "It's a pencil box."
+        ],
+        "correctIndex": 0,
+        "hint": "It's a paper box.: Đó là một hộp giấy."
+      },
+      {
+        "id": 96,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/shehasanewnotebook.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "She has a nice notebook.",
+          "She has a neat notebook.",
+          "She has a new notebook."
+        ],
+        "correctIndex": 2,
+        "hint": "She has a new notebook.: Bạn ấy có một quyển vở mới."
+      },
+      {
+        "id": 97,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/icanseeacloudthere.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "I can see a clock there.",
+          "I can see a cloud there.",
+          "I can see a clown there."
+        ],
+        "correctIndex": 1,
+        "hint": "I can see a cloud there.: Mình thấy một đám mây ở đó."
+      },
+      {
+        "id": 98,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/thisdictionaryismine.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "This dictionary is mine.",
+          "This drawing is mine.",
+          "This diary is mine."
+        ],
+        "correctIndex": 0,
+        "hint": "This dictionary is mine.: Quyển từ điển này là của mình."
+      },
+      {
+        "id": 99,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/ihaveanewpencil.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "I have a new pencil case.",
+          "I have a new pen.",
+          "I have a new pencil."
+        ],
+        "correctIndex": 2,
+        "hint": "I have a new pencil.: Mình có một cái bút chì mới."
+      },
+      {
+        "id": 100,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/herschoolbagisgrey.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "Her school bag is great.",
+          "Her school bag is green.",
+          "Her school bag is grey."
+        ],
+        "correctIndex": 2,
+        "hint": "Her school bag is grey.: Cặp của bạn ấy màu xám."
+      },
+      {
+        "id": 101,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/icanseeaclockthere.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "I can see a clock there.",
+          "I can see a cloud there.",
+          "I can see a clown there."
+        ],
+        "correctIndex": 0,
+        "hint": "I can see a clock there.: Mình thấy một cái đồng hồ ở đó."
+      },
+      {
+        "id": 102,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/therulerislong.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "The ruler is long.",
+          "The ruler is light.",
+          "The ruler is little."
+        ],
+        "correctIndex": 0,
+        "hint": "The ruler is long.: Cái thước thì dài."
+      },
+      {
+        "id": 103,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/mayiborrowaruler.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "May I bring a ruler?",
+          "May I buy a ruler?",
+          "May I borrow a ruler?"
+        ],
+        "correctIndex": 2,
+        "hint": "May I borrow a ruler?: Mình mượn một cái thước được không?"
+      },
+      {
+        "id": 104,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/isthisyourrubber.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "Is this your rubber?",
+          "Is this your robot?",
+          "Is this your ruler?"
+        ],
+        "correctIndex": 0,
+        "hint": "Is this your rubber?: Đây có phải cục tẩy của bạn không?"
+      },
+      {
+        "id": 105,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/itsapaintbox.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "It's a paper box.",
+          "It's a paint box.",
+          "It's a pencil box."
+        ],
+        "correctIndex": 1,
+        "hint": "It's a paint box.: Đó là một hộp màu vẽ."
+      },
+      {
+        "id": 106,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/hehastwocrayons.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "He has two crayons.",
+          "He has twelve crayons.",
+          "He has ten crayons."
+        ],
+        "correctIndex": 0,
+        "hint": "He has two crayons.: Bạn ấy có hai bút sáp màu."
+      },
+      {
+        "id": 107,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/isthisyourruler.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "Is this your robot?",
+          "Is this your rubber?",
+          "Is this your ruler?"
+        ],
+        "correctIndex": 2,
+        "hint": "Is this your ruler?: Đây có phải thước của bạn không?"
+      },
+      {
+        "id": 108,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/mypencilisblue.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "My pencil is black.",
+          "My pencil is blue.",
+          "My pencil is brown."
+        ],
+        "correctIndex": 1,
+        "hint": "My pencil is blue.: Bút chì của mình màu xanh dương."
+      },
+      {
+        "id": 109,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/thedeskisunderthewindow.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "The desk is under the window.",
+          "The dish is under the window.",
+          "The dog is under the window."
+        ],
+        "correctIndex": 0,
+        "hint": "The desk is under the window.: Cái bàn ở dưới cửa sổ."
+      },
+      {
+        "id": 110,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/lookatthebirdplease.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "Look at the bird, please.",
+          "Look at the board, please.",
+          "Look at the boy, please."
+        ],
+        "correctIndex": 0,
+        "hint": "Look at the bird, please.: Hãy nhìn con chim kìa."
+      },
+      {
+        "id": 111,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/passmethestaplerplease.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "Pass me the sticker, please.",
+          "Pass me the scissors, please.",
+          "Pass me the stapler, please."
+        ],
+        "correctIndex": 2,
+        "hint": "Pass me the stapler, please.: Đưa giúp mình cái dập ghim."
+      },
+      {
+        "id": 112,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/closeyourbookplease.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "Close your bag, please.",
+          "Close your book, please.",
+          "Close your box, please."
+        ],
+        "correctIndex": 1,
+        "hint": "Close your book, please.: Hãy gấp sách lại."
+      },
+      {
+        "id": 113,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/thechalkisneartheboard.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "The child is near the board.",
+          "The chair is near the board.",
+          "The chalk is near the board."
+        ],
+        "correctIndex": 2,
+        "hint": "The chalk is near the board.: Viên phấn ở gần bảng."
+      },
+      {
+        "id": 114,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/closeyourbagplease.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "Close your bag, please.",
+          "Close your book, please.",
+          "Close your box, please."
+        ],
+        "correctIndex": 0,
+        "hint": "Close your bag, please.: Hãy đóng cặp lại."
+      },
+      {
+        "id": 115,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/icancountverywell.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "I can count very well.",
+          "I can colour very well.",
+          "I can cut very well."
+        ],
+        "correctIndex": 0,
+        "hint": "I can count very well.: Mình có thể đếm rất giỏi."
+      },
+      {
+        "id": 116,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/mypencilisblack.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "My pencil is black.",
+          "My pencil is blue.",
+          "My pencil is brown."
+        ],
+        "correctIndex": 0,
+        "hint": "My pencil is black.: Bút chì của mình màu đen."
+      },
+      {
+        "id": 117,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/thepencilcaseisred.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "The pencil case is red.",
+          "The pencil case is rectangular.",
+          "The pencil case is round."
+        ],
+        "correctIndex": 0,
+        "hint": "The pencil case is red.: Hộp bút màu đỏ."
+      },
+      {
+        "id": 118,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/myeraserisonthebook.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "My eraser is on the bed.",
+          "My eraser is on the box.",
+          "My eraser is on the book."
+        ],
+        "correctIndex": 2,
+        "hint": "My eraser is on the book.: Tẩy của mình ở trên quyển sách."
+      },
+      {
+        "id": 119,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/thisisasmallruler.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "This is a short ruler.",
+          "This is a small ruler.",
+          "This is a soft ruler."
+        ],
+        "correctIndex": 1,
+        "hint": "This is a small ruler.: Đây là một cái thước nhỏ."
+      },
+      {
+        "id": 120,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/putyourbookinthebag.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "Put your book in the bag.",
+          "Put your boots in the bag.",
+          "Put your books in the bag."
+        ],
+        "correctIndex": 0,
+        "hint": "Put your book in the bag.: Hãy cho quyển sách của bạn vào túi."
+      },
+      {
+        "id": 121,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/isthatacalculator.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "Is that a camera?",
+          "Is that a calculator?",
+          "Is that a computer?"
+        ],
+        "correctIndex": 1,
+        "hint": "Is that a calculator?: Kia có phải máy tính cầm tay không?"
+      },
+      {
+        "id": 122,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/therearebooksontheshelf.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "There are books on the shelf.",
+          "There are books on the sofa.",
+          "There are books on the seat."
+        ],
+        "correctIndex": 0,
+        "hint": "There are books on the shelf.: Có sách trên giá."
+      },
+      {
+        "id": 123,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/thereisamaponthewall.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "There is a map on the wall.",
+          "There is a mask on the wall.",
+          "There is a mat on the wall."
+        ],
+        "correctIndex": 0,
+        "hint": "There is a map on the wall.: Có một tấm bản đồ trên tường."
+      },
+      {
+        "id": 124,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/icancutverywell.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "I can colour very well.",
+          "I can cut very well.",
+          "I can count very well."
+        ],
+        "correctIndex": 1,
+        "hint": "I can cut very well.: Mình có thể cắt rất khéo."
+      },
+      {
+        "id": 125,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/ilikemyschoolbag.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "I like my school book.",
+          "I like my school desk.",
+          "I like my school bag."
+        ],
+        "correctIndex": 2,
+        "hint": "I like my school bag.: Mình thích cặp sách của mình."
+      },
+      {
+        "id": 126,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/whereismyglue.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "Where is my glass?",
+          "Where is my glue?",
+          "Where is my globe?"
+        ],
+        "correctIndex": 1,
+        "hint": "Where is my glue?: Keo dán của mình đâu?"
+      },
+      {
+        "id": 127,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/ineedsomepaint.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "I need some pens.",
+          "I need some paint.",
+          "I need some paper."
+        ],
+        "correctIndex": 1,
+        "hint": "I need some paint.: Mình cần một ít màu vẽ."
+      },
+      {
+        "id": 128,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/isthatacomputer.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "Is that a camera?",
+          "Is that a calculator?",
+          "Is that a computer?"
+        ],
+        "correctIndex": 2,
+        "hint": "Is that a computer?: Kia có phải máy vi tính không?"
+      },
+      {
+        "id": 129,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/thisismybag.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "This is my book.",
+          "This is my bag.",
+          "This is my box."
+        ],
+        "correctIndex": 1,
+        "hint": "This is my bag.: Đây là cái cặp của mình."
+      },
+      {
+        "id": 130,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/ilikemyschooldesk.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "I like my school book.",
+          "I like my school desk.",
+          "I like my school bag."
+        ],
+        "correctIndex": 1,
+        "hint": "I like my school desk.: Mình thích bàn học của mình."
+      },
+      {
+        "id": 131,
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe3/audios/mypencilsareinthebox.mp3",
+        "question": "",
+        "imageUrls": [
+          "",
+          "",
+          ""
+        ],
+        "imageNames": [
+          "My pencils are in the box.",
+          "My pictures are in the box.",
+          "My pens are in the box."
+        ],
+        "correctIndex": 0,
+        "hint": "My pencils are in the box.: Bút chì của mình ở trong hộp."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "text": "Colours",
+    "imageUrl": "https://hoangminhtiendev.github.io/ioe3/photos/topic8.png",
+    "scenes": []
+  },
+  {
+    "id": 9,
+    "text": "Hobbies",
+    "imageUrl": "https://hoangminhtiendev.github.io/ioe3/photos/topic9.png",
+    "scenes": []
+  },
+  {
+    "id": 10,
+    "text": "Sports and break time",
+    "imageUrl": "https://hoangminhtiendev.github.io/ioe3/photos/topic10.png",
+    "scenes": []
+  },
+  {
+    "id": 11,
+    "text": "House",
+    "imageUrl": "https://hoangminhtiendev.github.io/ioe3/photos/topic11.png",
+    "scenes": []
+  },
+  {
+    "id": 12,
+    "text": "Bedroom and furniture",
+    "imageUrl": "https://hoangminhtiendev.github.io/ioe3/photos/topic12.png",
+    "scenes": []
+  },
+  {
+    "id": 13,
+    "text": "Food and drinks",
+    "imageUrl": "https://hoangminhtiendev.github.io/ioe3/photos/topic13.png",
+    "scenes": []
+  },
+  {
+    "id": 14,
+    "text": "Pets",
+    "imageUrl": "https://hoangminhtiendev.github.io/ioe3/photos/topic14.png",
+    "scenes": []
+  },
+  {
+    "id": 15,
+    "text": "Toys",
+    "imageUrl": "https://hoangminhtiendev.github.io/ioe3/photos/topic15.png",
+    "scenes": []
+  },
+  {
+    "id": 16,
+    "text": "Daily activities",
+    "imageUrl": "https://hoangminhtiendev.github.io/ioe3/photos/topic16.png",
+    "scenes": []
+  },
+  {
+    "id": 17,
+    "text": "Outdoor activities",
+    "imageUrl": "https://hoangminhtiendev.github.io/ioe3/photos/topic17.png",
+    "scenes": []
+  },
+  {
+    "id": 18,
+    "text": "Zoo and wild animals",
+    "imageUrl": "https://hoangminhtiendev.github.io/ioe3/photos/topic18.png",
+    "scenes": []
+  },
+  {
+    "id": 19,
+    "text": "Clothes",
+    "imageUrl": "https://hoangminhtiendev.github.io/ioe3/photos/topic19.png",
+    "scenes": []
+  },
+  {
+    "id": 20,
+    "text": "Nature and weather",
+    "imageUrl": "https://hoangminhtiendev.github.io/ioe3/photos/topic20.png",
+    "scenes": []
+  },
+  {
+    "id": 21,
+    "text": "Numbers and the alphabet",
+    "imageUrl": "https://hoangminhtiendev.github.io/ioe3/photos/topic21.png",
+    "scenes": []
+  }
+]
